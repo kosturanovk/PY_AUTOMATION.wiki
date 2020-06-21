@@ -9,8 +9,13 @@
 5. selenium==3.141.0
 
 ## How to, and remarks:
-* -parameters file (browser choice to be set) available in run_config.yaml
-* -test case 1 credentials set (5 invalid) available in credentials.yaml
+* -parameters file (browser choice to be set) available in run_config.yaml, **please note:** there is a direct path to the file embeded in the code, before running make sure to change the value. 
+(files: conftest.py, BaseApp.py)
+* -test case 1 credentials set (5 invalid) available in credentials.yaml 
+**please note:** there is a direct path to the file embeded in the code, before running make sure to change the value. 
+(files: Tests.py)
+* **please note:** there is a direct path to the webdriver executable, before running make sure to change the value. 
+(file conftest.py)
 * -parallel launch command (windows cmd):
 C:\Users\kostu\eclipse-workspace\MusalaCheck_PY>pytest -n 3 Tests.py
 -n 3 = 3 threads are created one for each test case
